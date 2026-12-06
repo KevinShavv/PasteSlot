@@ -9,9 +9,9 @@ A tiny, fully-offline quick-paste tool for macOS and Windows.
 
 <br>
 
-[**⬇ Windows · zip**](https://github.com/KevinShavv/PasteSlot/releases/download/v1.0-preview/PasteSlot-Windows-v1.0-preview.zip)
+[**Download for Windows (.zip)**](https://github.com/KevinShavv/PasteSlot/releases/download/v1.0-preview/PasteSlot-Windows-v1.0-preview.zip)
 &nbsp;·&nbsp;
-[**⬇ macOS · dmg**](https://github.com/KevinShavv/PasteSlot/releases/download/v1.0-preview/PasteSlot-Mac-v1.0-preview.dmg)
+[**Download for macOS (.dmg)**](https://github.com/KevinShavv/PasteSlot/releases/download/v1.0-preview/PasteSlot-Mac-v1.0-preview.dmg)
 &nbsp;·&nbsp;
 [All releases](https://github.com/KevinShavv/PasteSlot/releases)
 

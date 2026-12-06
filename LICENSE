@@ -1,0 +1,39 @@
+﻿PasteSlot 便利贴 软件许可协议
+
+一、授权
+   免费供个人及组织内部使用、复制和分发；可以修改源代码自用。
+
+二、隐私
+   本软件不包含任何联网功能，不收集、不上传、不共享任何数据。您保存的所有内容只存放在本机 %APPDATA%\PasteSlot 文件夹中。
+
+三、软件在您电脑上会做的事
+   • 键盘：为识别快捷键会监听键盘事件，但只在按住右 Alt（或您设置的 Alt）时处理数字键 0–9，不记录、不保存任何其它按键。
+   • 剪贴板：粘贴和存入时会临时使用剪贴板，完成后恢复原内容；开启「剪贴板记忆」时，会在本机保存最近复制的内容（可随时关闭或清空）。密码管理器标记为隐私的内容不会被记录。
+   • 开机自启：写入当前用户的启动项（HKCU\...\Run），可在设置里关闭。
+   • 安装与卸载：只写入您选择的安装文件夹、快捷方式和当前用户的注册表项，不需要管理员权限；卸载时只删除安装程序创建的内容，并由您决定是否保留数据。
+
+四、免责声明
+   本软件按「现状」提供，不附带任何明示或暗示的担保。因使用本软件造成的任何直接或间接损失，作者不承担责任。请勿用它保存密码等敏感信息。
+
+继续安装即表示您已阅读并同意本协议。
+
+============================================================
+
+PasteSlot — License Agreement
+
+1. License
+   Free to use, copy and share for personal use and within organizations. You may modify the source code for your own use.
+
+2. Privacy
+   This software contains no networking code. It does not collect, upload or share any data. Everything you save stays on this computer, in %APPDATA%\PasteSlot.
+
+3. What the software does on your computer
+   • Keyboard: to detect its shortcuts it listens to keyboard events, but it only acts on the number keys 0–9 while the right Alt key (or the Alt keys you choose) is held. No other keys are recorded or stored.
+   • Clipboard: pasting and saving briefly use the clipboard and restore it afterwards. When “Clipboard History” is on, recent copies are stored locally (you can turn it off or clear it at any time). Content marked private by password managers is never recorded.
+   • Open at login: adds an entry to your user's startup list (HKCU\...\Run). You can turn it off in Settings.
+   • Install / uninstall: only writes to the folder you choose, its shortcuts and your user's registry keys. No administrator rights are needed. Uninstalling removes only what the installer created; you choose whether to keep your data.
+
+4. Disclaimer
+   The software is provided “as is”, without warranty of any kind. The author is not liable for any direct or indirect loss arising from its use. Please do not use it to store passwords or other secrets.
+
+By continuing the installation you confirm that you have read and accept this agreement.

@@ -17,15 +17,15 @@ A tiny, fully-offline quick-paste tool for macOS and Windows.
 
 <br>
 
-<a href="videos/PasteSlot-Promo-EN.mp4"><img src="screenshots/preview-en.gif" width="760" alt="PasteSlot in action — 9-second preview"></a>
+<a href="videos/PasteSlot-Promo-EN.mp4"><img src="screenshots/preview-en.webp" width="760" alt="PasteSlot promo video — live preview"></a>
 
-**▶ [Full English promo — 43 s, 1080p60, with sound](videos/PasteSlot-Promo-EN.mp4)** · **[中文宣传片](videos/PasteSlot-Promo-ZH.mp4)**
+**▶ [Full promo video — 43 s · 1080p60 · with sound](videos/PasteSlot-Promo-EN.mp4)** · **[中文宣传片](videos/PasteSlot-Promo-ZH.mp4)**
+
+<sub>The clip above is the promo, playing on a loop and muted. Click it — or either link — to watch the full 43-second video with sound.</sub>
 
 <br>
 
 <img src="screenshots/quick-window.png" width="760" alt="PasteSlot quick window">
-
-<sub>The GIF above plays on its own; click it to watch the full promo with sound.</sub>
 
 </div>
 
@@ -95,9 +95,11 @@ Current version **v1.0-preview**. Bugs and suggestions are welcome in [Issues](h
 
 ### 宣传片
 
-<a href="videos/PasteSlot-Promo-ZH.mp4"><img src="screenshots/preview-zh.gif" width="720" alt="PasteSlot 实际操作预览"></a>
+<a href="videos/PasteSlot-Promo-ZH.mp4"><img src="screenshots/preview-zh.webp" width="720" alt="PasteSlot 宣传片 实际画面预览"></a>
 
-**▶ [完整中文宣传片 — 43 秒，1080p60，带声音](videos/PasteSlot-Promo-ZH.mp4)** · **[English promo](videos/PasteSlot-Promo-EN.mp4)**
+**▶ [完整中文宣传片 — 43 秒 · 1080p60 · 带声音](videos/PasteSlot-Promo-ZH.mp4)** · **[English promo](videos/PasteSlot-Promo-EN.mp4)**
+
+<sub>上面这段是宣传片本身，正在无声循环播放。点它（或右边的链接）看完整的 43 秒带声音版本。</sub>
 
 ### 快捷键
 

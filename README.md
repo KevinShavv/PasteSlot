@@ -17,15 +17,15 @@ A tiny, fully-offline quick-paste tool for macOS and Windows.
 
 <br>
 
-<a href="videos/PasteSlot-Promo-EN.mp4"><img src="screenshots/promo-en.png" width="760" alt="Watch the PasteSlot promo (English)"></a>
+<a href="videos/PasteSlot-Promo-EN.mp4"><img src="screenshots/preview-en.gif" width="760" alt="PasteSlot in action — 9-second preview"></a>
 
-**▶ [Watch the English promo — 1080p60](videos/PasteSlot-Promo-EN.mp4)** · **[中文版宣传片](videos/PasteSlot-Promo-ZH.mp4)**
+**▶ [Full English promo — 43 s, 1080p60, with sound](videos/PasteSlot-Promo-EN.mp4)** · **[中文宣传片](videos/PasteSlot-Promo-ZH.mp4)**
 
 <br>
 
 <img src="screenshots/quick-window.png" width="760" alt="PasteSlot quick window">
 
-<sub>Click a poster or a link to play the video right here on GitHub.</sub>
+<sub>The GIF above plays on its own; click it to watch the full promo with sound.</sub>
 
 </div>
 
@@ -93,6 +93,12 @@ Current version **v1.0-preview**. Bugs and suggestions are welcome in [Issues](h
 
 你反复输入同样的内容——预设回复、提示词、地址、截图、合同模板。把它们存进 **9 个快捷槽**，在任何输入框里一按就粘贴。只用**右边**的 Option / Alt，不会和其他软件的快捷键冲突。
 
+### 宣传片
+
+<a href="videos/PasteSlot-Promo-ZH.mp4"><img src="screenshots/preview-zh.gif" width="720" alt="PasteSlot 实际操作预览"></a>
+
+**▶ [完整中文宣传片 — 43 秒，1080p60，带声音](videos/PasteSlot-Promo-ZH.mp4)** · **[English promo](videos/PasteSlot-Promo-EN.mp4)**
+
 ### 快捷键
 
 | 按键 | 作用 |
@@ -111,12 +117,6 @@ Current version **v1.0-preview**. Bugs and suggestions are welcome in [Issues](h
 - **快捷窗口 / 片段面板**：点一下就粘贴，支持搜索、拖动排序、批量操作
 - **粘贴后自动恢复剪贴板**：不会弄丢你原来复制的内容
 - **音效、开机自启、中英双语、自选存储位置**（可以放外接硬盘）
-
-### 宣传片
-
-<a href="videos/PasteSlot-Promo-ZH.mp4"><img src="screenshots/promo-zh.png" width="760" alt="PasteSlot 宣传片 中文版"></a>
-
-**▶ [观看中文宣传片（1080p60）](videos/PasteSlot-Promo-ZH.mp4)** · **[English promo](videos/PasteSlot-Promo-EN.mp4)**
 
 ### 安装
 
